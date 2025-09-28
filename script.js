@@ -115,4 +115,4 @@ const loadData=()=>{
     }
 }
 
-// loadData();
+loadData();
